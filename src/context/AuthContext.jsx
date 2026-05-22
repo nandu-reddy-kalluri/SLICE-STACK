@@ -2,7 +2,7 @@ import { createContext, useContext, useMemo } from "react";
 import { useLocalStorage } from "../hooks/useLocalStorage.js";
 
 const AuthContext = createContext(null);
-const VALID_EMAIL = "nandureddy81.kalluri@gmail.com";
+const VALID_EMAIL = "varshithg94@gmail.com";
 const VALID_PASSWORD = "varshith1234";
 
 export function AuthProvider({ children }) {
@@ -15,7 +15,7 @@ export function AuthProvider({ children }) {
       return { ok: false, error: "Invalid Email or Password" };
     }
     setIsLoggedIn(true);
-    setUser({ email: VALID_EMAIL, name: "Nandu Reddy" });
+    setUser({ email: VALID_EMAIL, name: "Varshith" });
     return { ok: true };
   };
 
